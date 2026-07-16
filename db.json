@@ -1,5 +1,15 @@
 {
-
-"transactions": []
-
+  "transactions": [
+    {
+      "title": "nithi",
+      "amount": "1200",
+      "type": "Income",
+      "category": "Salary",
+      "date": "2026-07-16",
+      "payment": "Cash",
+      "notes": "jo",
+      "receipt": "",
+      "id": 1
+    }
+  ]
 }
